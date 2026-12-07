@@ -1,95 +1,184 @@
 {
-"addBoxToCart": "Add my box to cart",
-"address": "Street address",
-"backToShop": "Back to shop",
-"boxDeal": "Six-pack deal",
-"boxFull": "Your box is full — ready for the cart!",
-"boxItem": "Six-pack donut box",
-"boxNotFull": "Pick 6 donuts to add your box to the cart.",
-"boxPriceNote": "Six-pack box — $10.75 total, demo price",
-"boxSub": "Tap a flavor below and it drops into the next empty slot. Tap a filled slot to change it.",
-"boxTitle": "Build your box of six",
-"brand": "six.",
-"brandTag": "donut picker",
-"cart": "Cart",
-"cartBrowse": "Browse flavors",
-"cartEmpty": "Your cart is empty. Pick six donuts and the box will wait here.",
-"cartTitle": "Your cart",
-"checkout": "Checkout",
-"checkoutNote": "Demo only — no payment is taken and nothing is delivered for real.",
-"checkoutTitle": "Demo checkout",
-"city": "City",
-"clearBox": "Clear box",
-"clearSearch": "Clear search",
-"close": "Close",
-"continueShopping": "Continue shopping",
-"delivery": "Delivery",
-"errAddress": "Please enter your street address.",
-"errName": "Please enter your name.",
-"errPhone": "Please enter a valid phone number (at least 7 digits).",
-"f10Desc": "Tart raspberry glaze with a pink sugar crunch.",
-"f10Name": "Raspberry Rush",
-"f1Desc": "Pink strawberry glaze, rainbow sprinkles, pure joy.",
-"f1Name": "Strawberry Glaze",
-"f2Desc": "Rich chocolate fudge glaze with a chocolate drizzle.",
-"f2Name": "Chocolate Fudge",
-"f3Desc": "Warm maple glaze topped with crispy candied bacon.",
-"f3Name": "Maple Bacon",
-"f4Desc": "Earthy matcha glaze with white chocolate drizzle.",
-"f4Name": "Matcha Cloud",
-"f5Desc": "Blueberry glaze with dried blueberry crumble.",
-"f5Name": "Blueberry Burst",
-"f6Desc": "Buttery caramel glaze, sea-salt flakes and toffee drizzle.",
-"f6Name": "Salted Caramel",
-"f7Desc": "Classic vanilla glaze loaded with rainbow sprinkles.",
-"f7Name": "Vanilla Sprinkles",
-"f8Desc": "Zesty lemon glaze with candied lemon zest.",
-"f8Name": "Lemon Zing",
-"f9Desc": "Cookies-and-cream glaze with chocolate cookie crumbs.",
-"f9Name": "Cookies & Cream",
-"footerNote": "six. is a demo donut picker. All prices are demo prices, no payment is taken, and nothing is delivered.",
-"footerRights": "All donuts are drawn with CSS and SVG. No photos were used.",
-"footerSource": "An original rebuild inspired by the SmartDuke reel “Seriously fun Web Design” — the Sixer donut picker. No source code or assets were copied. Built from the cover frame only; the reel was not watchable in full.",
-"heroCta": "Start picking my six",
-"heroEyebrow": "Seriously fun donut picking",
-"heroNote": "One donut was $10.75 in the reel — the whole box of six is $10.75 here. Demo deal, obviously.",
-"heroSub": "Tap a flavor, watch it drop into your box, and build the six-pack of your dreams. Warm, glazed, and entirely demo.",
-"heroTitle": "Pick six. Eat happy.",
-"how1Text": "Tap any flavor and it drops into your box. Six slots, six donuts, zero wrong answers.",
-"how1Title": "1. Pick six",
-"how2Text": "Surprise yourself with a random box, or swap any slot until the box looks exactly right.",
-"how2Title": "2. Mix it up",
-"how3Text": "Add the full box for $10.75, check out in a minute, and pick it up warm — demo only, of course.",
-"how3Title": "3. Box it up",
-"howTitle": "How picking works",
-"name": "Full name",
-"navFlavors": "Flavors",
-"navHow": "How it works",
-"navPick": "Pick six",
-"noResults": "No flavors match that search. Try another word.",
-"orderDone": "Order placed — thank you!",
-"orderNumber": "Demo order number",
-"orderThanks": "This is a demo shop, so nothing will be charged or delivered. Your box of six is already smiling at you.",
-"phone": "Phone number",
-"pickHint": "Tap a flavor to fill the next empty slot. Tap a filled donut to select that slot, then tap a flavor to swap it.",
-"pickedLabel": "picked",
-"pickup": "Pickup",
-"placeOrder": "Place demo order",
-"qty": "Quantity",
-"remove": "Remove",
-"searchLabel": "Search flavors",
-"searchPlaceholder": "Search flavors…",
-"singleAdd": "Add single",
-"singleItem": "Single donut",
-"singlePrice": "$2.50 each",
-"slotClear": "Clear this slot",
-"slotEmpty": "Empty slot",
-"slotSelected": "Selected — tap a flavor to swap it",
-"surpriseMe": "Surprise me",
-"tagBestseller": "Bestseller",
-"tagClassic": "Classic",
-"tagFanFav": "Fan favourite",
-"tagNew": "New",
-"tagVegan": "Vegan",
-"total": "Total"
+  "nav": {
+    "links": [
+      "The six",
+      "Boxes",
+      "Shops"
+    ],
+    "cta": "Build a box",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "kicker": "Donuts · Nasr City · open 8am",
+    "title": "Pick six. That is the whole menu.",
+    "line": "Sixer makes six donuts a day and nothing else. You pick six for a box, we glaze them while you wait, and the box is EGP 240 whether you take six of one or one of each.",
+    "cta": "Pick your six",
+    "secondary": "See today's six",
+    "scroll": "Down",
+    "photoAlt": "A box of six glazed donuts on a light counter"
+  },
+  "lede": {
+    "title": "Six flavours, changed when we get bored, not weekly.",
+    "body": "The case holds six kinds. When one runs out, that is the end of it for the day. The list is on the wall and on this page, updated each morning before eight, with the one we think is best that day marked.",
+    "meta": [
+      {
+        "label": "Flavours",
+        "value": "6"
+      },
+      {
+        "label": "Box of six",
+        "value": "EGP 240"
+      },
+      {
+        "label": "Made",
+        "value": "From 5am"
+      },
+      {
+        "label": "Sold out",
+        "value": "Most days by 6pm"
+      }
+    ]
+  },
+  "rows": {
+    "eyebrow": "How it works",
+    "title": "Order without a queue",
+    "items": [
+      {
+        "n": "01",
+        "title": "Pick six in the app",
+        "body": "Tap six donuts, any mix. The box is priced the same regardless, so there is no reason not to try the one you are unsure about.",
+        "photoAlt": "A phone showing a grid of donuts"
+      },
+      {
+        "n": "02",
+        "title": "We glaze to order",
+        "body": "Base donuts are fried in the morning; the glaze goes on when you order. A box sits for two hours before we will not sell it.",
+        "photoAlt": "A donut being dipped in glaze"
+      },
+      {
+        "n": "03",
+        "title": "Collect in fifteen minutes",
+        "body": "One counter, one queue for collections. Show the order number and the box is handed over, already closed.",
+        "photoAlt": "A donut box being handed over a counter"
+      },
+      {
+        "n": "04",
+        "title": "Or have it delivered nearby",
+        "body": "Nasr City, Heliopolis and Mohandessin, within 40 minutes, in a box that keeps them upright.",
+        "photoAlt": "A delivery bag on a scooter"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "6",
+        "label": "Flavours, no more"
+      },
+      {
+        "value": "240",
+        "label": "EGP a box"
+      },
+      {
+        "value": "15 min",
+        "label": "To collect"
+      },
+      {
+        "value": "5am",
+        "label": "First fry"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Today",
+    "title": "The six, this morning",
+    "items": [
+      {
+        "caption": "Pistachio cream"
+      },
+      {
+        "caption": "Salted caramel"
+      },
+      {
+        "caption": "Raspberry glaze"
+      },
+      {
+        "caption": "The case at 8am"
+      }
+    ]
+  },
+  "quote": {
+    "text": "A place that sells six things and does them properly beats a place that sells twenty and does none of them well.",
+    "attribution": "Youssef Amin",
+    "role": "Comes every Friday"
+  },
+  "cta": {
+    "eyebrow": "Order",
+    "title": "Build a box for collection",
+    "body": "Send the mix and a collection time. We glaze it fifteen minutes before you arrive, so it is not sitting in the case.",
+    "bullets": [
+      "EGP 240 a box of six",
+      "Collect in 15 minutes",
+      "Delivery within 5 km"
+    ],
+    "note": "We stop selling a flavour when it runs out. No substitutions."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Phone",
+    "message": "Your six, and a collection time",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "+20 ...",
+    "messagePlaceholder": "2 pistachio, 2 caramel, 2 raspberry, 18:30",
+    "submit": "Order the box",
+    "success": "Order in. We confirm by message and glaze before you arrive.",
+    "error": "Check the name and phone, then send again."
+  },
+  "footer": {
+    "blurb": "Sixer makes six donuts a day in Nasr City, glazed to order, sold in boxes of six for EGP 240.",
+    "columns": [
+      {
+        "title": "Eat",
+        "links": [
+          "Today's six",
+          "Build a box",
+          "Delivery",
+          "Coffee"
+        ]
+      },
+      {
+        "title": "Shops",
+        "links": [
+          "Nasr City",
+          "Heliopolis",
+          "Mohandessin",
+          "Hours"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "WhatsApp",
+          "Instagram",
+          "Catering"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Sixer, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "SIXER — Pick six. That is the whole menu.",
+    "description": ""
+  }
 }
